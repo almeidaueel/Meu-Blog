@@ -10,3 +10,22 @@ header {
     text-align: center;
     padding: 30px;
 }
+
+.welcome-marquee {
+    display: block;
+    background: #333;
+    padding: 8px 0;
+}
+
+.welcome-marquee span {
+    font-family: Verdana, serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.blog-since {
+    text-align: center;
+    font-size: 12px;
+    margin-top: 5px;
+}
